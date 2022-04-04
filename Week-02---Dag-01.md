@@ -78,5 +78,5 @@ maakte ik namelijk geen aparte route aan voor het tonen van de zoekresultaten.
 Dit moest ik nu wel echt doen. 
 
 Daarnaast moest ik ook even weten dat ik de van de ```value``` van het input-veld 
-kon ophalen met ```ree.query.q```. Hier kwam de hulp van mijn medestudenten
+kon ophalen met ```req.query.q```. Hier kwam de hulp van mijn medestudenten
 heel goed van pas😄.
